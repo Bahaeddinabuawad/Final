@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Search bachelor and master academic programs at Universum International College.">
+    <meta name="theme-color" content="#68112c">
+    <title>Academic Programs | Universum International College</title>
+    <link rel="icon" href="favicon.ico">
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/main.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+    <header class="site-header">
+      <div class="header-content">
+        <img class="college-logo" src="images/uni-emblem.png" alt="Universum International College emblem" width="52" height="52">
+        <div>
+          <p class="college-name">Universum International College</p>
+          <p class="college-tagline">Student Registration Portal</p>
+        </div>
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="main-nav">Menu</button>
+      </div>
+      <nav class="site-nav" id="main-nav" aria-label="Main navigation">
+        <ul class="nav-list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="programs.html" aria-current="page">Programs</a></li>
+          <li><a href="admissions.html">Admissions</a></li>
+          <li><a href="register.html">Register</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+    <main id="main-content" tabindex="-1">
+      <section class="page-heading">
+        <h1>Academic Programs</h1>
+        <p>Explore realistic sample pathways for bachelor and master study.</p>
+      </section>
+      <div class="filter-panel">
+        <div class="field">
+          <label for="program-search">Search programs</label>
+          <input type="text" id="program-search" autocomplete="off" placeholder="Search by name, faculty, or keyword">
+        </div>
+        <div class="field">
+          <label for="faculty-filter">Faculty</label>
+          <select id="faculty-filter" autocomplete="off">
+            <option value="all">All faculties</option>
+            <option value="Computer Science">Computer Science</option>
+            <option value="Business">Business</option>
+            <option value="Law">Law</option>
+            <option value="Social Sciences">Social Sciences</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="level-filter">Study level</label>
+          <select id="level-filter" autocomplete="off">
+            <option value="all">All levels</option>
+            <option value="BSc">Bachelor (BSc)</option>
+            <option value="MSc">Master (MSc)</option>
+          </select>
+        </div>
+        <button class="secondary-button" id="program-reset" type="button">Reset filters</button>
+      </div>
+      <p class="result-count" id="program-count" aria-live="polite" aria-atomic="true">Showing 0 programs</p>
+      <div class="program-results" id="program-results"></div>
+    </main>
+    <footer class="site-footer">
+      <p>&copy; 2026 Universum International College &mdash; Unofficial academic student demo project. No real data is collected or stored.</p>
+    </footer>
+  </body>
+</html>

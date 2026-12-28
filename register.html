@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Submit a demo student registration for Universum International College.">
+    <meta name="theme-color" content="#68112c">
+    <title>Demo Student Registration | Universum International College</title>
+    <link rel="icon" href="favicon.ico">
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/main.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+    <header class="site-header">
+      <div class="header-content">
+        <img class="college-logo" src="images/uni-emblem.png" alt="Universum International College emblem" width="52" height="52">
+        <div>
+          <p class="college-name">Universum International College</p>
+          <p class="college-tagline">Student Registration Portal</p>
+        </div>
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="main-nav">Menu</button>
+      </div>
+      <nav class="site-nav" id="main-nav" aria-label="Main navigation">
+        <ul class="nav-list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="programs.html">Programs</a></li>
+          <li><a href="admissions.html">Admissions</a></li>
+          <li><a href="register.html" aria-current="page">Register</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+    <main id="main-content" tabindex="-1">
+      <section class="form-card">
+        <div class="form-heading">
+          <h1>Student Registration Form</h1>
+          <p>Complete this demo form. No details are sent or stored.</p>
+        </div>
+        <form id="registration-form" novalidate>
+          <div class="form-section">
+            <h2>Personal information</h2>
+            <div class="field-grid">
+              <div class="field field-wide">
+                <label for="full-name">Full name <span class="required">*</span></label>
+                <input type="text" id="full-name" name="fullName" autocomplete="name" placeholder="Enter a demo full name" required aria-describedby="full-name-error">
+                <p class="field-error" id="full-name-error"></p>
+              </div>
+              <div class="field">
+                <label for="date-of-birth">Date of birth <span class="required">*</span></label>
+                <input type="date" id="date-of-birth" name="dateOfBirth" autocomplete="off" required aria-describedby="date-of-birth-error">
+                <p class="field-error" id="date-of-birth-error"></p>
+              </div>
+              <div class="field">
+                <label for="gender">Gender</label>
+                <select id="gender" name="gender" autocomplete="sex">
+                  <option value="">Prefer not to say</option>
+                  <option value="female">Female</option>
+                  <option value="male">Male</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="email">Email address <span class="required">*</span></label>
+                <input type="email" id="email" name="email" autocomplete="email" placeholder="demo@example.com" required aria-describedby="email-error">
+                <p class="field-error" id="email-error"></p>
+              </div>
+              <div class="field">
+                <label for="phone">Phone number <span class="required">*</span></label>
+                <input type="tel" id="phone" name="phone" autocomplete="tel" placeholder="Enter a demo number" required aria-describedby="phone-error">
+                <p class="field-error" id="phone-error"></p>
+              </div>
+              <div class="field field-wide">
+                <label for="address">Home address</label>
+                <textarea id="address" name="address" autocomplete="street-address" placeholder="Enter your street, city, and country"></textarea>
+              </div>
+            </div>
+          </div>
+          <div class="form-section">
+            <h2>Academic information</h2>
+            <div class="field-grid">
+              <div class="field">
+                <label for="student-id">Student ID (if available)</label>
+                <input type="text" id="student-id" name="studentId" autocomplete="off" placeholder="Enter your student ID">
+              </div>
+              <div class="field">
+                <label for="previous-school">Previous school</label>
+                <input type="text" id="previous-school" name="previousSchool" autocomplete="off" placeholder="Enter your school name">
+              </div>
+              <div class="field">
+                <label for="program">Program or major <span class="required">*</span></label>
+                <input type="text" id="program" name="program" autocomplete="off" placeholder="e.g. Computer Science" required aria-describedby="program-error">
+                <p class="field-error" id="program-error"></p>
+              </div>
+              <div class="field">
+                <label for="study-level">Study level <span class="required">*</span></label>
+                <select id="study-level" name="studyLevel" autocomplete="off" required aria-describedby="study-level-error">
+                  <option value="">Select a study level</option>
+                  <option value="undergraduate">Undergraduate (BSc)</option>
+                  <option value="graduate">Graduate (MSc)</option>
+                  <option value="other">Other</option>
+                </select>
+                <p class="field-error" id="study-level-error"></p>
+              </div>
+              <div class="field">
+                <label for="graduation-year">Year of graduation</label>
+                <input type="number" id="graduation-year" name="graduationYear" autocomplete="off" min="1950" max="2100" placeholder="e.g. 2026" aria-describedby="graduation-year-error">
+                <p class="field-error" id="graduation-year-error"></p>
+              </div>
+              <div class="field">
+                <label for="gpa">Previous GPA (if applicable)</label>
+                <input type="number" id="gpa" name="gpa" autocomplete="off" min="0" max="4" step="0.01" placeholder="e.g. 3.25" aria-describedby="gpa-help gpa-error">
+                <p class="help-text" id="gpa-help">Enter a value from 0 to 4.00.</p>
+                <p class="field-error" id="gpa-error"></p>
+              </div>
+            </div>
+          </div>
+          <div class="form-actions">
+            <div class="consent-group">
+              <label class="consent">
+                <input type="checkbox" id="confirm-details" name="confirmDetails" required aria-describedby="confirm-details-error">
+                <span>I confirm that the information is demo data. <span class="required">*</span></span>
+              </label>
+              <p class="field-error" id="confirm-details-error" aria-live="polite"></p>
+            </div>
+            <button type="submit">Submit registration</button>
+          </div>
+        </form>
+        <section class="confirmation-card" id="registration-confirmation" aria-live="polite" tabindex="-1" hidden>
+          <h2>Demo registration confirmed</h2>
+          <dl id="registration-summary"></dl>
+          <p>No information was saved or transmitted.</p>
+        </section>
+      </section>
+    </main>
+    <footer class="site-footer">
+      <p>&copy; 2026 Universum International College &mdash; Unofficial academic student demo project. No real data is collected or stored.</p>
+    </footer>
+  </body>
+</html>
